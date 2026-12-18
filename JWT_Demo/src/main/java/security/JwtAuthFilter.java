@@ -15,8 +15,12 @@ Exempel payload på JWT-token - kan användas i t.ex. Postman
   "name": "Martin",
   "iss": "https://issuer.example",
   "aud": "my-api",
-  "sub": "martin.haagen"
+  "sub": "martin.haagen",
+  "exp": 1893456000
 }
+
+exp är en Unix-tidsstämpel (sekunder sedan 1970-01-01). 1893456000 = 2030-01-01.
+Skapa ett HS256-token på https://jwt.io med payloaden ovan och hemligheten nedan.
 
 
  */
